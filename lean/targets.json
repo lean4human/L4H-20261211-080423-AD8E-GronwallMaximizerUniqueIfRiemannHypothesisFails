@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-080423-AD8E-GronwallMaximizerUniqueIfRiemannHypothesisFails",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Assume the Riemann Hypothesis is false. For each integer $n>1$, define the Gronwall function by\n\n$$G(n)=\\frac{\\sigma(n)}{n\\log\\log n},\\qquad \\sigma(n)=\\sum_{d\\mid n}d.$$\n\nThe sum runs over the positive divisors of $n$, and both logarithms are natural. Theorem Five, part three, shows that $\\mu=\\max_{\\substack{n\\in\\mathbb N\\\\ n>5040}} G(n)$ is attained. Let $A_1$ and $A'_1$ be the least and greatest integers strictly above $5040$ that attain $\\mu$, respectively. The authors conjecture that $A_1=A'_1$.\n\nEquivalently, does every pair of integers $a,b>5040$ satisfying\n\n$$(\\forall n\\in\\mathbb N,\\ n>5040\\implies G(n)\\le G(a))\\ \\land\\ (\\forall n\\in\\mathbb N,\\ n>5040\\implies G(n)\\le G(b))$$\n\nsatisfy $a=b$?",
+          "title": "Uniqueness of the Gronwall maximizer if the Riemann Hypothesis fails",
+          "value": "The conjecture asks whether a single integer attains the paper's maximum of the Gronwall function under failure of the Riemann Hypothesis."
+        },
+        "zh": {
+          "statement": "假设黎曼假设为假。对每个整数 $n>1$，定义格龙沃尔函数\n\n$$G(n)=\\frac{\\sigma(n)}{n\\log\\log n},\\qquad \\sigma(n)=\\sum_{d\\mid n}d.$$\n\n求和遍历 $n$ 的所有正因数，两次对数均为自然对数。由定理五第三部分，$\\mu=\\max_{\\substack{n\\in\\mathbb N\\\\ n>5040}} G(n)$ 能够取到。令 $A_1$ 和 $A'_1$ 分别为严格大于 $5040$ 且取到 $\\mu$ 的最小整数与最大整数。作者猜想 $A_1=A'_1$。\n\n等价地，任取满足\n\n$$(\\forall n\\in\\mathbb N,\\ n>5040\\implies G(n)\\le G(a))\\ \\land\\ (\\forall n\\in\\mathbb N,\\ n>5040\\implies G(n)\\le G(b))$$\n\n的整数 $a,b>5040$，是否必有 $a=b$？",
+          "title": "黎曼假设为假时格龙沃尔函数最大值取得点的唯一性",
+          "value": "这个猜想询问黎曼假设为假时，论文中的格龙沃尔函数最大值是否只在一个整数处取得。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Geoffrey Caveney",
+          "Jean-Louis Nicolas",
+          "Jonathan Sondow"
+        ],
+        "locator": "Printed page sixteen, footnote two in the proof of Theorem Five, part three.",
+        "path": "README.md",
+        "prior_credit": "Caveney, Nicolas, and Sondow proposed the uniqueness conjecture and proved that the maximum is attained under failure of the Riemann Hypothesis. The accompanying Lean derivation uses a pinned Riemann Hypothesis declaration whose source credits the proof to Levent Alpöge, with Claude.",
+        "revision": "5e2baccf14cdbff7c070e3d5e57e8040b1f498ab",
+        "sha256": "f1cf944c291ae9f3c0f3bdfd3857d3e09bd9c2a69ced6b0d8bdb32eff084617b"
+      },
+      "state": "preparing",
+      "target_digest": "26bcfb7a92f602e33acdf680978790ba1a0c825d6d3f77a5887f501708d32296"
+    }
+  }
 }
